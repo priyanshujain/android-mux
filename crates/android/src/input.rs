@@ -17,7 +17,7 @@ pub fn type_text(serial: &str, text: &str) -> Result<()> {
     if !text.is_ascii() {
         bail!(
             "`input text` only handles ASCII and this has other characters in it; \
-             use `wsctl android mirror` and Cmd+V instead"
+             use `android-mux mirror` and Cmd+V instead"
         );
     }
 

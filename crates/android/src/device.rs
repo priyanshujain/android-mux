@@ -36,7 +36,7 @@ pub struct Device {
 }
 
 impl Device {
-    /// One-line form for `wsctl android list`.
+    /// One-line form for `android-mux list`.
     pub fn label(&self) -> String {
         let name = self.model.as_deref().unwrap_or("unknown");
         format!(
